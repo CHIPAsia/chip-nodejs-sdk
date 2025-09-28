@@ -2,6 +2,7 @@ const https = require('https')
 // const bodyParser = require('body-parser') 
 
 const express = require('express')
+const cors = require('cors')
 const fs = require('fs')
 const Chip = require('Chip').default
 
@@ -22,6 +23,8 @@ app.use(function(req, res, next) {
     next()
   })
 })
+
+app.use(cors())
 
 /**
  * IF YOU'RE USING PLUGIN: body-parse
