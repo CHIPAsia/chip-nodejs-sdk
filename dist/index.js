@@ -11,8 +11,8 @@ var _ClientDetails = _interopRequireDefault(require("./model/ClientDetails"));
 var _PurchaseDetails = _interopRequireDefault(require("./model/PurchaseDetails"));
 var _Product = _interopRequireDefault(require("./model/Product"));
 var _PaymentApi = _interopRequireDefault(require("./api/PaymentApi"));
-function _interopRequireDefault(obj) { return obj && obj.__esModule ? obj : { "default": obj }; }
-var _default = {
+function _interopRequireDefault(e) { return e && e.__esModule ? e : { "default": e }; }
+var _default = exports["default"] = {
   ApiClient: _ApiClient["default"],
   PaymentMethods: _PaymentMethods["default"],
   PaymentApi: _PaymentApi["default"],
@@ -21,4 +21,3 @@ var _default = {
   PurchaseDetails: _PurchaseDetails["default"],
   Product: _Product["default"]
 };
-exports["default"] = _default;
