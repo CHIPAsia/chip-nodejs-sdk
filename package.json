@@ -14,7 +14,6 @@
   },
   "dependencies": {
     "@babel/cli": "^7.28.3",
-    "Chip": "github:CHIPAsia/chip-nodejs-sdk#v1.0.0",
     "superagent": "10.2.3"
   },
   "devDependencies": {
