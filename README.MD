@@ -7,12 +7,12 @@ Before you start, make sure you already have created `Brand ID` and `API Key` fr
 
 ### npm
 ```bash
-npm install https://github.com/CHIPAsia/chip-nodejs-sdk.git#v1.0.2
+npm install https://github.com/CHIPAsia/chip-nodejs-sdk.git#v1.0.3
 ```
 
 ### yarn
 ```bash
-yarn add https://github.com/CHIPAsia/chip-nodejs-sdk.git#v1.0.2
+yarn add https://github.com/CHIPAsia/chip-nodejs-sdk.git#v1.0.3
 ```
 
 ## Getting Started
